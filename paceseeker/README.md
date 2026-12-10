@@ -55,6 +55,12 @@ AI-driven Dollar-Cost Averaging that trades a user-selected verified Solana toke
 - **Free weekly access**: post one verified promo per week for 7 days on every app linked at claim time.
 - **Ecosystem**: one paid subscription in any StealthLynk app unlocks every linked app at equivalent value — a PaceSeeker sub includes Blipp and a 100 GB PhotoLynk plan, and any paid PhotoLynk storage plan (100 GB+) or Blipp One plan unlocks PaceSeeker. Apps link automatically by verifying the same Solana wallet.
 
+## Availability
+
+- **Android**: [Download on Google Play](https://play.google.com/store/apps/details?id=com.stealthlynk.paceseeker)
+- **Solana Mobile**: `solanadappstore://details?id=com.stealthlynk.paceseeker` (deep link — opens the listing on Seeker devices)
+- **iOS**: vote-gated — community votes at [stealthlynk.io](https://stealthlynk.io/#paceseeker) decide the App Store release (1,000 votes)
+
 ## Safety
 
 - Daily loss cap (default $100 USDC, resets at midnight UTC)
