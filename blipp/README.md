@@ -27,6 +27,6 @@
 
 ## Status
 
-Coming soon to Google Play and the Solana Mobile dApp Store (Android). iOS is vote-gated — community votes at [stealthlynk.io](https://stealthlynk.io/#blipp) decide the App Store release (1,000 votes).
+Available on the Solana Mobile dApp Store; coming soon to Google Play (Android). iOS is vote-gated — community votes at [stealthlynk.io](https://stealthlynk.io/#blipp) decide the App Store release (1,000 votes).
 
 **Packages**: `ai.blipp` (Google Play) · `ai.blipp.solana` (Solana dApp Store)
