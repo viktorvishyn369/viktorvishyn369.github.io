@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YieldLynk — Risk Disclosure</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 60px 24px;
+        }
+        .container { max-width: 720px; margin: 0 auto; }
+        h1 { color: #C9A84C; font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
+        .subtitle { color: #888; font-size: 0.9rem; margin-bottom: 40px; }
+        h2 { color: #fff; font-size: 1.2rem; font-weight: 700; margin-top: 32px; margin-bottom: 12px; }
+        h3 { color: #ccc; font-size: 1.05rem; font-weight: 600; margin-top: 20px; margin-bottom: 10px; }
+        p { color: #bbb; margin-bottom: 14px; font-size: 0.95rem; }
+        ul { color: #bbb; margin-bottom: 14px; padding-left: 24px; }
+        li { margin-bottom: 8px; font-size: 0.95rem; }
+        a { color: #C9A84C; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .updated { color: #666; font-size: 0.82rem; margin-top: 40px; border-top: 1px solid #2a2a2a; padding-top: 16px; }
+        strong { color: #fff; font-weight: 600; }
+        .banner {
+            background: rgba(201,168,76,0.08);
+            border: 1px solid rgba(201,168,76,0.2);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Risk Disclosure</h1>
+        <p class="subtitle">YieldLynk — Self-Custody Yield Software</p>
+        <p class="updated" style="border: none; padding: 0; margin-bottom: 24px;">Last Updated: December 14, 2026</p>
+
+        <div class="banner">
+            <strong>You can lose some or all of the funds you deploy.</strong> Digital asset yield strategies involve substantial risk, no outcome is guaranteed, and displayed APY figures are estimates — not promises. SIM mode exists so you can evaluate behavior without real funds. Only deploy what you can afford to lose.
+        </div>
+
+        <h2>1. Software Risk</h2>
+        <p>YieldLynk is <strong>experimental software under active development</strong> and has not undergone a formal third-party audit. Transaction verification, Guardian pool monitoring, and sentinel breakers reduce — but cannot eliminate — the chance of a bad transaction or a bad pool being used. Software bugs, RPC failures, or simulation mismatches can still cause loss.</p>
+
+        <h2>2. Market and Price Risk</h2>
+        <p>SOL and every token the app touches can lose value at any time — including while staked or supplied. Yield earned in tokens does not offset a falling token price. Stablecoins can depeg.</p>
+
+        <h2>3. Leverage Loop Risk (Highest)</h2>
+        <p>Leverage-loop positions borrow SOL against a staked-SOL collateral token on Kamino. This is the app's riskiest strategy:</p>
+        <ul>
+            <li><strong>Liquidation:</strong> if your collateral value falls relative to your debt past the market's liquidation threshold, the protocol sells your collateral at a penalty. You can lose the position and keep the debt.</li>
+            <li><strong>Interest accrual:</strong> debt grows every slot. If borrow cost exceeds staking yield, the position bleeds value continuously.</li>
+            <li><strong>LTV drift:</strong> health degrades passively as interest accrues or prices move — a position safe today may need deleveraging tomorrow.</li>
+            <li><strong>Deleveraging is not guaranteed:</strong> in Direct mode, safety exits wait for your wallet approval — a degrading position while you are away stays at risk until you act. In Session mode the app attempts guard exits automatically, but network congestion or protocol conditions can still prevent timely exits.</li>
+            <li><strong>Swap legs:</strong> loop construction and unwinding route through Jupiter — slippage and MEV apply on each leg.</li>
+        </ul>
+
+        <h2>4. Liquid Staking Token Risk</h2>
+        <ul>
+            <li><strong>Depeg:</strong> an LST's market price can trade below its backing, temporarily or permanently.</li>
+            <li><strong>Smart contract:</strong> stake-pool programs can contain bugs or be exploited.</li>
+            <li><strong>Liquidity:</strong> thin pools make exits expensive — Jupiter round-trip checks reduce but don't remove this.</li>
+            <li><strong>Validator performance:</strong> underlying validator downtime or slashing reduces yield or principal.</li>
+        </ul>
+
+        <h2>5. Native Staking Risk</h2>
+        <ul>
+            <li><strong>Slashing-adjacent losses</strong> and validator downtime reduce rewards or principal.</li>
+            <li><strong>Unbonding delay:</strong> deactivating a stake takes up to an epoch (~2–3 days) — funds are illiquid during cooldown.</li>
+            <li><strong>Validator selection:</strong> delegation quality affects returns; YieldLynk rotates flagged validators but cannot guarantee performance.</li>
+        </ul>
+
+        <h2>6. Lending Vault Risk</h2>
+        <p>Kamino Earn vault shares represent a claim on vault assets:</p>
+        <ul>
+            <li>Vault strategies depend on borrower demand and lending market conditions — APY varies and can go near zero or negative after fees.</li>
+            <li>Share price can decline if the vault takes losses.</li>
+            <li>Withdrawals are protocol-mediated; stress conditions can delay exits.</li>
+            <li>Kamino program upgrades or exploits can impair vault funds.</li>
+        </ul>
+
+        <h2>7. Swap and Price-Impact Risk</h2>
+        <p>Every leg routes through Jupiter Aggregator. Quoted prices move before signing; slippage bounds limit but do not eliminate worse-than-expected fills. Simulation bounds are checked per transaction, yet volatile markets can still produce poor execution.</p>
+
+        <h2>8. Monitoring Is a Safety Aid, Not a Guarantee</h2>
+        <p>Guardian re-verification (mint/authority pins, liquidity round-trips, depeg checks, TVL velocity, program-upgrade pins, share-price floors) runs periodically and before deploys. It can fail closed — blocking deploys or flagging pools — but no automated check catches every risk, and an UNKNOWN state may simply be stale data. Network, RPC, or endpoint outages can leave positions unmonitored for stretches.</p>
+
+        <h2>9. Session Vault Custody Boundary</h2>
+        <p>Session mode signs without per-transaction prompts inside your configured caps. A compromised device keystore, a stolen unlocked device, or an OS-level exploit could sign within those caps. Keep allocation budgets small, protect device unlocks, and revoke the vault on any suspicion. Revealing the session key exports full control of vault-held funds to whoever sees it.</p>
+
+        <h2>10. Third-Party and Network Risk</h2>
+        <p>Jupiter, Kamino, RPC providers, LST issuers, validators, wallets, and Solana itself are outside StealthLynk's control. Outages, exploits, governance actions, or censorship at any of them can delay, degrade, or lose funds.</p>
+
+        <h2>11. No Advice</h2>
+        <p>Nothing in YieldLynk — plans, scores, APY figures, pool labels — is financial, legal, or tax advice. Consult your own advisors. You are solely responsible for your decisions and obligations.</p>
+
+        <h2>12. Contact</h2>
+        <p>StealthLynk LLC — <a href="https://stealthlynk.io">stealthlynk.io</a> — <a href="mailto:support@stealthlynk.io">support@stealthlynk.io</a></p>
+
+        <p class="updated">YieldLynk Risk Disclosure — StealthLynk LLC</p>
+    </div>
+</body>
+</html>
