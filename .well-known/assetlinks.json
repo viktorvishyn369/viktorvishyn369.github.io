@@ -52,5 +52,16 @@
         "81:21:52:1F:DF:28:92:D5:22:85:92:5F:02:88:92:E5:FD:C1:88:A5:09:7F:45:00:49:24:2A:58:5D:9C:7C:C0"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stealthlynk.yieldlynk",
+      "sha256_cert_fingerprints": [
+        "04:8F:39:8E:B0:60:10:F2:48:7C:29:91:99:BC:26:FC:C6:95:C8:C7:E3:56:16:17:83:26:3A:8A:9A:28:B0:22",
+        "B3:71:F0:74:88:7C:FD:F9:C4:7C:AA:1B:77:1E:4B:C6:58:06:91:93:81:FB:3F:49:E1:DE:68:0F:F2:D0:29:1E"
+      ]
+    }
   }
 ]
