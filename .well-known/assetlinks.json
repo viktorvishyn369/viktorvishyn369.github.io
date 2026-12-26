@@ -1,67 +1,92 @@
 [
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.photosync.app",
-      "sha256_cert_fingerprints": [
-        "0D:B2:F0:1D:BD:14:CF:10:FB:B8:71:BF:25:1E:56:8D:59:39:25:75:BA:79:01:5D:01:59:C9:1E:0C:72:7C:70"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.photolynk.solana",
-      "sha256_cert_fingerprints": [
-        "BB:3F:56:90:B5:DE:89:82:D5:A7:86:CC:B1:AC:80:18:2B:ED:A3:1F:EB:DD:75:52:B3:69:53:30:0D:90:11:A6"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.stealthlynk.paceseeker",
-      "sha256_cert_fingerprints": [
-        "4E:8C:9D:CE:B9:4B:8D:50:97:BD:B1:EE:FC:CB:FB:9F:D7:C8:23:58:C8:36:41:23:37:4E:6E:A0:2D:42:2E:55",
-        "0D:B2:F0:1D:BD:14:CF:10:FB:B8:71:BF:25:1E:56:8D:59:39:25:75:BA:79:01:5D:01:59:C9:1E:0C:72:7C:70"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "ai.blipp.solana",
-      "sha256_cert_fingerprints": [
-        "A6:3D:19:A4:8E:C6:10:10:01:85:C4:FE:A7:6A:54:41:BC:69:6D:85:6E:C8:DB:A1:FD:27:5F:1A:56:2B:51:A3"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "ai.blipp",
-      "sha256_cert_fingerprints": [
-        "A6:3D:19:A4:8E:C6:10:10:01:85:C4:FE:A7:6A:54:41:BC:69:6D:85:6E:C8:DB:A1:FD:27:5F:1A:56:2B:51:A3",
-        "52:24:41:60:3A:5A:EE:F7:BA:2D:67:4D:88:44:48:32:FC:D5:CD:A2:D6:1D:11:A2:D9:13:C9:AF:26:9E:16:49",
-        "3C:19:C1:7E:83:05:5B:88:F0:C2:5B:7D:FC:F2:A1:41:4A:28:EA:A5:89:1A:8A:B3:4A:E2:F7:F3:D4:8C:C9:FE",
-        "81:21:52:1F:DF:28:92:D5:22:85:92:5F:02:88:92:E5:FD:C1:88:A5:09:7F:45:00:49:24:2A:58:5D:9C:7C:C0"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.stealthlynk.yieldlynk",
-      "sha256_cert_fingerprints": [
-        "04:8F:39:8E:B0:60:10:F2:48:7C:29:91:99:BC:26:FC:C6:95:C8:C7:E3:56:16:17:83:26:3A:8A:9A:28:B0:22",
-        "B3:71:F0:74:88:7C:FD:F9:C4:7C:AA:1B:77:1E:4B:C6:58:06:91:93:81:FB:3F:49:E1:DE:68:0F:F2:D0:29:1E"
-      ]
-    }
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.photosync.app",
+   "sha256_cert_fingerprints": [
+    "0D:B2:F0:1D:BD:14:CF:10:FB:B8:71:BF:25:1E:56:8D:59:39:25:75:BA:79:01:5D:01:59:C9:1E:0C:72:7C:70"
+   ]
   }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.photolynk.solana",
+   "sha256_cert_fingerprints": [
+    "BB:3F:56:90:B5:DE:89:82:D5:A7:86:CC:B1:AC:80:18:2B:ED:A3:1F:EB:DD:75:52:B3:69:53:30:0D:90:11:A6"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.stealthlynk.paceseeker",
+   "sha256_cert_fingerprints": [
+    "4E:8C:9D:CE:B9:4B:8D:50:97:BD:B1:EE:FC:CB:FB:9F:D7:C8:23:58:C8:36:41:23:37:4E:6E:A0:2D:42:2E:55",
+    "0D:B2:F0:1D:BD:14:CF:10:FB:B8:71:BF:25:1E:56:8D:59:39:25:75:BA:79:01:5D:01:59:C9:1E:0C:72:7C:70"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "ai.blipp.solana",
+   "sha256_cert_fingerprints": [
+    "A6:3D:19:A4:8E:C6:10:10:01:85:C4:FE:A7:6A:54:41:BC:69:6D:85:6E:C8:DB:A1:FD:27:5F:1A:56:2B:51:A3"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "ai.blipp",
+   "sha256_cert_fingerprints": [
+    "A6:3D:19:A4:8E:C6:10:10:01:85:C4:FE:A7:6A:54:41:BC:69:6D:85:6E:C8:DB:A1:FD:27:5F:1A:56:2B:51:A3",
+    "52:24:41:60:3A:5A:EE:F7:BA:2D:67:4D:88:44:48:32:FC:D5:CD:A2:D6:1D:11:A2:D9:13:C9:AF:26:9E:16:49",
+    "3C:19:C1:7E:83:05:5B:88:F0:C2:5B:7D:FC:F2:A1:41:4A:28:EA:A5:89:1A:8A:B3:4A:E2:F7:F3:D4:8C:C9:FE",
+    "81:21:52:1F:DF:28:92:D5:22:85:92:5F:02:88:92:E5:FD:C1:88:A5:09:7F:45:00:49:24:2A:58:5D:9C:7C:C0"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.stealthlynk.yieldlynk",
+   "sha256_cert_fingerprints": [
+    "04:8F:39:8E:B0:60:10:F2:48:7C:29:91:99:BC:26:FC:C6:95:C8:C7:E3:56:16:17:83:26:3A:8A:9A:28:B0:22",
+    "B3:71:F0:74:88:7C:FD:F9:C4:7C:AA:1B:77:1E:4B:C6:58:06:91:93:81:FB:3F:49:E1:DE:68:0F:F2:D0:29:1E"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.stealthlynk.helixwire",
+   "sha256_cert_fingerprints": [
+    "15:80:8B:76:43:23:ED:A9:1D:48:4E:3A:9B:EF:DA:70:77:C1:0E:CA:04:4E:57:1F:4D:6A:7A:E3:56:A1:1C:27",
+    "FC:57:69:64:14:BC:1E:B9:AC:F5:24:24:83:51:42:7E:BC:F8:31:CB:0E:D4:11:28:0C:11:43:0B:D1:F0:A0:19"
+   ]
+  }
+ }
 ]

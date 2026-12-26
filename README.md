@@ -4,3 +4,4 @@ StealthLynk config mirror — per-app signed remote-config bootstrap files serve
 - `blipp-remote-config.json` — **Blipp** (on-device voice companion)
 - `paceseeker-remote-config.json` — PaceSeeker (self-custodial Solana auto-trading)
 - `photolynk-remote-config.json` — PhotoLynk (encrypted photo & video backup)
+- `yieldlynk-remote-config.json` — YieldLynk (self-custodial Solana yield orchestration)

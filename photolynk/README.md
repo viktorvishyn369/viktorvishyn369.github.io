@@ -174,7 +174,7 @@ PhotoLynk offers two optional in-app purchases:
 - A verified post grants 7 days on every app linked to your account at claim time, stacked on your remaining term
 
 ### StealthLynk Ecosystem
-- A paid subscription in any StealthLynk app unlocks the others at equivalent value: any paid PhotoLynk storage plan unlocks PaceSeeker and Blipp, and a PaceSeeker or Blipp One subscription includes a 100 GB PhotoLynk plan — all under one account
+- A paid subscription in any StealthLynk app unlocks the others at equivalent value: any paid PhotoLynk storage plan unlocks PaceSeeker, Blipp and YieldLynk, and a PaceSeeker or Blipp One subscription includes a 100 GB PhotoLynk plan — all under one account
 - Apps link automatically by proving the same Solana wallet; no extra steps required. The one-time Premium upgrade stays PhotoLynk-only
 
 All Solana payments are processed on-chain. PhotoLynk does not directly handle payment card information. Purchases are final and non-refundable except as required by applicable law.

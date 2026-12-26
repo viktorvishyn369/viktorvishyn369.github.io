@@ -16,7 +16,7 @@
 - **Trial**: one-time 7-day free trial per device; every entitlement carries a 3-day grace tail
 - **Stacking**: purchases and earned free weeks start where the current term ends — remaining trial days are never lost
 - **Free weekly option**: a verified weekly promo post grants 7 days on every app linked at claim time
-- **Ecosystem**: a Blipp One subscription unlocks PaceSeeker and a 100 GB PhotoLynk plan on the same StealthLynk account — and any paid StealthLynk plan unlocks Blipp. Apps link automatically by proving the same Solana wallet
+- **Ecosystem**: a Blipp One subscription unlocks PaceSeeker, YieldLynk and a 100 GB PhotoLynk plan on the same StealthLynk account — and any paid StealthLynk plan unlocks Blipp. Apps link automatically by proving the same Solana wallet
 
 ## Legal
 
