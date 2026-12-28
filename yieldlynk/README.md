@@ -1,6 +1,6 @@
-# YieldLynk — Self-Custodial Solana Yield Orchestrator
+# YieldTick — Self-Custodial Solana Yield Orchestrator
 
-<img src="icon.png" alt="YieldLynk" width="120">
+<img src="icon.png" alt="YieldTick" width="120">
 
 Self-custodial Solana yield orchestration. Answer five questions, get an audited allocation plan across staking and lending — deploy through your own wallet or a biometric-gated session vault. Your keys never leave your device.
 
@@ -21,8 +21,8 @@ Self-custodial Solana yield orchestration. Answer five questions, get an audited
 
 ## Subscription
 
-- **Free for now** — YieldLynk ships without a paywall; the ecosystem slot is reserved for a future $1.75 USD/month plan
-- **Ecosystem**: once live, one paid subscription in any StealthLynk app unlocks every linked app at equivalent value — a YieldLynk sub will include PhotoLynk storage, PaceSeeker and Blipp, and any paid plan in those apps will unlock YieldLynk. Apps link automatically by verifying the same Solana wallet.
+- **Free for now** — YieldTick ships without a paywall; the ecosystem slot is reserved for a future $1.75 USD/month plan
+- **Ecosystem**: once live, one paid subscription in any StealthLynk app unlocks every linked app at equivalent value — a YieldTick sub will include PhotoLynk storage, PaceSeeker and Blipp, and any paid plan in those apps will unlock YieldTick. Apps link automatically by verifying the same Solana wallet.
 
 ## Availability
 
