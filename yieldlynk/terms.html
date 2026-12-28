@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YieldLynk — Terms of Use</title>
+    <title>YieldTick — Terms of Use</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -39,16 +39,16 @@
 </head>
 <body>
     <div class="container">
-        <h1>YieldLynk</h1>
+        <h1>YieldTick</h1>
         <p class="subtitle">Self-custodial Solana yield orchestrator</p>
         <p class="updated" style="border: none; padding: 0; margin-bottom: 24px;">Last Updated: December 27, 2026</p>
 
         <div class="banner">
-            <strong>YieldLynk is self-custodial software</strong> — not a financial institution, custodian, broker, or investment advisor. StealthLynk does not hold your funds, cannot access your private keys, and does not execute transactions without your signature. All deployment decisions derive from a plan you configure.
+            <strong>YieldTick is self-custodial software</strong> — not a financial institution, custodian, broker, or investment advisor. StealthLynk does not hold your funds, cannot access your private keys, and does not execute transactions without your signature. All deployment decisions derive from a plan you configure.
         </div>
 
-        <h2>1. About YieldLynk</h2>
-        <p>YieldLynk is a <strong>non-custodial, client-side software utility</strong> that runs on your device. It builds a yield allocation plan from your answers (risk profile, assets, horizon) and routes funds on Solana through third-party protocols you approve:</p>
+        <h2>1. About YieldTick</h2>
+        <p>YieldTick is a <strong>non-custodial, client-side software utility</strong> that runs on your device. It builds a yield allocation plan from your answers (risk profile, assets, horizon) and routes funds on Solana through third-party protocols you approve:</p>
         <ul>
             <li><strong>Liquid staking tokens (LSTs)</strong> — SOL exchanged for staking tokens (e.g. JitoSOL, mSOL, JupSOL, INF) via Jupiter Aggregator</li>
             <li><strong>Restaking tokens</strong> — SOL exchanged for restaked-staking tokens (e.g. fragSOL, kySOL, ezSOL) via Jupiter Aggregator</li>
@@ -56,37 +56,37 @@
             <li><strong>Lending vaults</strong> — deposits into third-party lending vaults (Kamino Earn, Jupiter Lend, Save, MarginFi), held as share tokens in your wallet</li>
             <li><strong>Leverage loops</strong> — collateralized borrow-and-restake positions on Kamino lending markets</li>
         </ul>
-        <p>YieldLynk is not a financial institution, exchange, custodian, broker-dealer, investment adviser, or money services business. YieldLynk does not:</p>
+        <p>YieldTick is not a financial institution, exchange, custodian, broker-dealer, investment adviser, or money services business. YieldTick does not:</p>
         <ul>
             <li>Hold, custody, or control your funds or digital assets</li>
             <li>Exercise discretion over your capital beyond the plan you configure</li>
             <li>Access your private keys, seed phrases, or wallet credentials</li>
             <li>Provide investment advice, recommendations, or guarantees of any kind — including any APY shown</li>
         </ul>
-        <p>All blockchain activity is initiated by <strong>your wallet signatures</strong> (Direct mode) or <strong>a device-held session key you provision</strong> (Session vault mode) through third-party interfaces: Solana RPC nodes, Jupiter Aggregator, Kamino, and DeFiLlama. YieldLynk builds and verifies transactions locally; it does not operate the underlying protocols.</p>
+        <p>All blockchain activity is initiated by <strong>your wallet signatures</strong> (Direct mode) or <strong>a device-held session key you provision</strong> (Session vault mode) through third-party interfaces: Solana RPC nodes, Jupiter Aggregator, Kamino, and DeFiLlama. YieldTick builds and verifies transactions locally; it does not operate the underlying protocols.</p>
 
         <h2>2. Self-Custody</h2>
-        <p>YieldLynk is <strong>self-custodial</strong>:</p>
+        <p>YieldTick is <strong>self-custodial</strong>:</p>
         <ul>
             <li>Your wallet's private keys never leave your wallet — Direct mode signs every transaction inside your wallet app.</li>
             <li>Session vault keys are generated on-device, wrapped in hardware-backed secure storage (Android Keystore / iOS Keychain), and gated by biometrics.</li>
-            <li>YieldLynk developers have no access to your wallet, session keys, or funds beyond what is public on the Solana blockchain.</li>
-            <li>YieldLynk cannot recover your wallet or vault key if lost. The session key can be revealed to you under biometric verification so you can import it into a standard wallet.</li>
+            <li>YieldTick developers have no access to your wallet, session keys, or funds beyond what is public on the Solana blockchain.</li>
+            <li>YieldTick cannot recover your wallet or vault key if lost. The session key can be revealed to you under biometric verification so you can import it into a standard wallet.</li>
         </ul>
 
         <h2>3. Signing Modes</h2>
         <h3>Direct wallet mode</h3>
-        <p>Every transaction requires your explicit approval in your connected wallet (Seed Vault, Phantom, Solflare, Ledger via MWA). YieldLynk never signs unattended in Direct mode — runs start when you press Run, and queued safety exits wait for your approval.</p>
+        <p>Every transaction requires your explicit approval in your connected wallet (Seed Vault, Phantom, Solflare, Ledger via MWA). YieldTick never signs unattended in Direct mode — runs start when you press Run, and queued safety exits wait for your approval.</p>
         <h3>Session vault mode</h3>
         <p>You provision an on-device session key and fund a spending budget. The app may then sign transactions <strong>only within your configured plan, allocation caps, and safety bounds</strong> — inside runs you trigger and in automatic safety exits — without prompting per transaction. You can sweep funds back to your wallet or revoke the vault at any time. Deploy runs are always initiated by you; the app never deploys funds on its own schedule.</p>
         <h3>SIM mode</h3>
         <p>SIM mode replays the identical pipeline — real quotes, real transaction building, real program-allowlist verification, real network simulation — with paper balances and no broadcast. It is for evaluation, not prediction of results.</p>
 
         <h2>4. Transaction Verification</h2>
-        <p>Before any signature, YieldLynk verifies each transaction locally: program-allowlist checks on every instruction, per-account pinning and amount bounds, expected balance deltas bounded to the leg's intent, network simulation of the signed bytes, and cross-verification of relevant account state against a second independent RPC endpoint where available. A verification failure blocks the transaction. These checks are a safety aid, not a guarantee — see the <a href="/yieldlynk/risk.html">Risk Disclosure</a>.</p>
+        <p>Before any signature, YieldTick verifies each transaction locally: program-allowlist checks on every instruction, per-account pinning and amount bounds, expected balance deltas bounded to the leg's intent, network simulation of the signed bytes, and cross-verification of relevant account state against a second independent RPC endpoint where available. A verification failure blocks the transaction. These checks are a safety aid, not a guarantee — see the <a href="/yieldlynk/risk.html">Risk Disclosure</a>.</p>
 
         <h2>5. Third-Party Dependencies</h2>
-        <p>YieldLynk depends on services and protocols outside StealthLynk's control. Their availability, correctness, pricing, and security are their operators' responsibility:</p>
+        <p>YieldTick depends on services and protocols outside StealthLynk's control. Their availability, correctness, pricing, and security are their operators' responsibility:</p>
         <ul>
             <li>Solana RPC endpoints (public and StealthLynk-proxied)</li>
             <li>Jupiter Aggregator (quotes, swaps, token metadata) and Jupiter Lend (lending vaults)</li>
@@ -99,20 +99,20 @@
         <p>StealthLynk does not control and is not responsible for losses caused by third-party protocols, wallets, RPC providers, or the Solana network itself.</p>
 
         <h2>6. Fees and Pricing</h2>
-        <p>YieldLynk currently charges no subscription or software fee. Third-party costs always apply and are paid by you on-chain: Solana network fees, priority fees, validator commissions, protocol fees (Kamino, Jupiter route fees), and price impact/slippage on swaps. Any future fee will be disclosed in-app before it applies.</p>
+        <p>YieldTick currently charges no subscription or software fee. Third-party costs always apply and are paid by you on-chain: Solana network fees, priority fees, validator commissions, protocol fees (Kamino, Jupiter route fees), and price impact/slippage on swaps. Any future fee will be disclosed in-app before it applies.</p>
 
         <h2>7. Remote Configuration and Updates</h2>
-        <p>YieldLynk fetches signed configuration from StealthLynk servers: a remote-config file verified on-device with a pinned Ed25519 key (update notices, feature and display flags), and a security-policy envelope verified with the post-quantum algorithm ML-DSA-44 (RPC and data-source endpoint ordering, route allow/deny lists, post-quantum vault settings). Unsigned, malformed or stale payloads are rejected. Serving these files requires the server to see your IP address and request time; no wallet or identifying payload is sent. An in-app prompt may appear when a newer version is available; updating is your choice.</p>
+        <p>YieldTick fetches signed configuration from StealthLynk servers: a remote-config file verified on-device with a pinned Ed25519 key (update notices, feature and display flags), and a security-policy envelope verified with the post-quantum algorithm ML-DSA-44 (RPC and data-source endpoint ordering, route allow/deny lists, post-quantum vault settings). Unsigned, malformed or stale payloads are rejected. Serving these files requires the server to see your IP address and request time; no wallet or identifying payload is sent. An in-app prompt may appear when a newer version is available; updating is your choice.</p>
         <p>Separately, once a wallet is connected the app registers an anonymous, per-install identifier with the StealthLynk ecosystem service and may ask you to sign a one-time bind message proving ownership of your public wallet address. This is used only to fold your StealthLynk applications into a single shared account (for example, a suite subscription purchased in a sibling app). It creates no username, password, or personal profile — see the <a href="/yieldlynk/privacy.html">Privacy Policy</a> for exactly what is stored.</p>
 
         <h2>8. Informational Content</h2>
         <p>APY figures, safety scores, TVL data, and pool health shown in the app are computed from public on-chain and third-party data. They are informational estimates only — not investment advice, not a guarantee of returns, and not a representation that any pool is safe. Guardian checks can flag or exclude pools, but no automated check can detect every risk.</p>
 
         <h2>9. No Control</h2>
-        <p>You retain full control: positions can be exited from the Caliber tab (per-route unwinds) or the emergency exit-all, the vault can be swept, and the app can be uninstalled at any time. Funds held inside third-party protocols remain bound by those protocols' rules — withdrawal queues (native unstaking epochs), lending market liquidity, and vault withdrawal mechanics are not controlled by YieldLynk.</p>
+        <p>You retain full control: positions can be exited from the Caliber tab (per-route unwinds) or the emergency exit-all, the vault can be swept, and the app can be uninstalled at any time. Funds held inside third-party protocols remain bound by those protocols' rules — withdrawal queues (native unstaking epochs), lending market liquidity, and vault withdrawal mechanics are not controlled by YieldTick.</p>
 
         <h2>10. Acceptance</h2>
-        <p>By connecting a wallet and using YieldLynk, you confirm that you have read and accept these Terms of Use, the <a href="/yieldlynk/privacy.html">Privacy Policy</a>, and the <a href="/yieldlynk/risk.html">Risk Disclosure</a> — including that digital asset yield strategies can lose some or all committed funds. If you do not accept, do not connect a wallet.</p>
+        <p>By connecting a wallet and using YieldTick, you confirm that you have read and accept these Terms of Use, the <a href="/yieldlynk/privacy.html">Privacy Policy</a>, and the <a href="/yieldlynk/risk.html">Risk Disclosure</a> — including that digital asset yield strategies can lose some or all committed funds. If you do not accept, do not connect a wallet.</p>
 
         <h2>11. Eligibility &amp; Your Responsibility</h2>
         <p>You must be of legal age and permitted to use such software in your jurisdiction. You are solely responsible for:</p>
@@ -124,7 +124,7 @@
         </ul>
 
         <h2>12. Experimental Software</h2>
-        <p>YieldLynk is actively developed software. It has not undergone a formal third-party security audit. Features may change, break, or be removed. SIM mode exists so you can evaluate behavior without real funds.</p>
+        <p>YieldTick is actively developed software. It has not undergone a formal third-party security audit. Features may change, break, or be removed. SIM mode exists so you can evaluate behavior without real funds.</p>
 
         <h2>13. Liability</h2>
         <p>To the maximum extent permitted by law, StealthLynk LLC provides this software "as is" without warranties of any kind, and is not liable for losses arising from use of the software — including market losses, liquidations, slashing, protocol exploits, network failures, or signing of transactions you approved.</p>
@@ -132,7 +132,7 @@
         <h2>14. Contact</h2>
         <p>StealthLynk LLC — <a href="https://stealthlynk.io">stealthlynk.io</a> — <a href="mailto:support@stealthlynk.io">support@stealthlynk.io</a></p>
 
-        <p class="updated">YieldLynk Terms of Use — StealthLynk LLC</p>
+        <p class="updated">YieldTick Terms of Use — StealthLynk LLC</p>
     </div>
 </body>
 </html>
