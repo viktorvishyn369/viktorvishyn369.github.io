@@ -41,7 +41,7 @@
     <div class="container">
         <h1>Risk Disclosure</h1>
         <p class="subtitle">YieldLynk — Self-Custody Yield Software</p>
-        <p class="updated" style="border: none; padding: 0; margin-bottom: 24px;">Last Updated: December 14, 2026</p>
+        <p class="updated" style="border: none; padding: 0; margin-bottom: 24px;">Last Updated: December 27, 2026</p>
 
         <div class="banner">
             <strong>You can lose some or all of the funds you deploy.</strong> Digital asset yield strategies involve substantial risk, no outcome is guaranteed, and displayed APY figures are estimates — not promises. SIM mode exists so you can evaluate behavior without real funds. Only deploy what you can afford to lose.
@@ -63,12 +63,13 @@
             <li><strong>Swap legs:</strong> loop construction and unwinding route through Jupiter — slippage and MEV apply on each leg.</li>
         </ul>
 
-        <h2>4. Liquid Staking Token Risk</h2>
+        <h2>4. Liquid Staking and Restaking Token Risk</h2>
         <ul>
             <li><strong>Depeg:</strong> an LST's market price can trade below its backing, temporarily or permanently.</li>
             <li><strong>Smart contract:</strong> stake-pool programs can contain bugs or be exploited.</li>
             <li><strong>Liquidity:</strong> thin pools make exits expensive — Jupiter round-trip checks reduce but don't remove this.</li>
             <li><strong>Validator performance:</strong> underlying validator downtime or slashing reduces yield or principal.</li>
+            <li><strong>Restaking tokens</strong> (fragSOL, kySOL, ezSOL) add a second protocol layer on top of the underlying LST — additional smart-contract exposure and reward mechanics that depend on the restaking issuer.</li>
         </ul>
 
         <h2>5. Native Staking Risk</h2>
@@ -79,12 +80,13 @@
         </ul>
 
         <h2>6. Lending Vault Risk</h2>
-        <p>Kamino Earn vault shares represent a claim on vault assets:</p>
+        <p>Vault shares in third-party lending protocols (Kamino Earn, Jupiter Lend, Save, MarginFi) represent a claim on vault assets:</p>
         <ul>
             <li>Vault strategies depend on borrower demand and lending market conditions — APY varies and can go near zero or negative after fees.</li>
             <li>Share price can decline if the vault takes losses.</li>
             <li>Withdrawals are protocol-mediated; stress conditions can delay exits.</li>
-            <li>Kamino program upgrades or exploits can impair vault funds.</li>
+            <li>Program upgrades or exploits at the lending protocol can impair vault funds.</li>
+            <li>Vaults whose underlying is a volatile token (not USDC/SOL) combine lending risk with direct price exposure to that token.</li>
         </ul>
 
         <h2>7. Swap and Price-Impact Risk</h2>
